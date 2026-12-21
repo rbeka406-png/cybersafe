@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="CyberSafe — простой гид по безопасности в интернете.">
+<title>CyberSafe — твоя безопасность в интернете</title>
+<style>
+:root{--bg:#081225;--panel:#101f3b;--panel2:#142747;--text:#eef5ff;--muted:#a9bad4;--blue:#63a7ff;--cyan:#65e0df;--line:#294064;--good:#65d6a2;--warn:#ffca75}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#17396a 0,transparent 36%),var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1100px,92%);margin:auto}.top{position:sticky;top:0;z-index:5;background:#081225eF;border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}nav{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:70px}.brand{font-size:1.25rem;font-weight:800;letter-spacing:.3px;display:flex;align-items:center;gap:10px}.logo{display:grid;place-items:center;width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,#2675db,#45d3cf);color:#06152b;font-weight:900}.links{display:flex;gap:22px;flex-wrap:wrap;color:var(--muted);font-size:.92rem}.links a:hover{color:var(--cyan)}.hero{padding:82px 0 64px;display:grid;grid-template-columns:1.25fr .75fr;gap:45px;align-items:center}.eyebrow{color:var(--cyan);font-weight:700;text-transform:uppercase;letter-spacing:2px;font-size:.78rem}.hero h1{font-size:clamp(2.5rem,6vw,4.7rem);line-height:1.04;margin:16px 0 20px;letter-spacing:-2px}.gradient{background:linear-gradient(90deg,#70b4ff,#65e0df);-webkit-background-clip:text;background-clip:text;color:transparent}.lead{color:var(--muted);font-size:1.12rem;max-width:650px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-block;border:0;border-radius:12px;padding:12px 18px;font-weight:750;cursor:pointer;background:linear-gradient(110deg,#428df0,#49c9d1);color:#06152b}.btn.secondary{background:transparent;color:var(--text);border:1px solid var(--line)}.shield{min-height:290px;border:1px solid #31517d;border-radius:28px;background:linear-gradient(145deg,#173763,#0d1a32);display:grid;place-items:center;position:relative;overflow:hidden;box-shadow:0 25px 80px #0005}.shield:before,.shield:after{content:"";position:absolute;border:1px solid #6bbcff35;border-radius:50%;width:270px;height:270px}.shield:after{width:350px;height:350px}.shield-icon{font-size:112px;filter:drop-shadow(0 0 24px #52cfff80);z-index:1}.floating{position:absolute;padding:8px 12px;border:1px solid #4773a5;background:#0b1c35;border-radius:10px;color:#cfe4ff;font-size:.82rem}.f1{top:25px;left:20px}.f2{right:18px;bottom:30px}.section{padding:58px 0}.section-head{max-width:700px;margin-bottom:28px}.section h2{font-size:clamp(1.8rem,4vw,2.7rem);line-height:1.15;margin:8px 0 12px}.muted{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:linear-gradient(160deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:18px;padding:22px}.card .ico{font-size:1.8rem}.card h3{margin:10px 0 6px}.card p{margin:0;color:var(--muted)}.steps{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.step{display:flex;gap:14px;padding:18px;border-radius:16px;background:#0e1c34;border:1px solid var(--line)}.num{flex:0 0 34px;height:34px;border-radius:10px;display:grid;place-items:center;background:#1c4779;color:#9bd5ff;font-weight:800}.demo{background:linear-gradient(145deg,#112748,#0d1a31);border:1px solid #31517d;border-radius:20px;padding:24px}.message{background:#f0f4fa;color:#1c2a3d;padding:16px;border-radius:12px;margin:14px 0;font-size:.95rem}.message small{display:block;color:#64748b;margin-bottom:7px}.redflag{color:#a52d36;font-weight:750}.quizbox{background:#0d1c34;border:1px solid var(--line);border-radius:20px;padding:24px}.question{font-size:1.12rem;font-weight:700;margin:0 0 16px}.answers{display:grid;gap:10px}.answer{padding:12px 14px;border-radius:11px;border:1px solid var(--line);background:#142747;color:var(--text);text-align:left;cursor:pointer;font:inherit}.answer:hover{border-color:var(--blue)}.answer:disabled{cursor:default;opacity:.8}.feedback{margin-top:14px;color:var(--cyan);font-weight:650;min-height:26px}.quiz-controls{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:18px}.toolrow{display:grid;grid-template-columns:1fr auto;gap:10px}.field{width:100%;padding:13px 14px;border-radius:11px;border:1px solid var(--line);background:#08172d;color:var(--text);font:inherit}.note{font-size:.88rem;color:var(--muted)}.meter{height:9px;background:#263b5c;border-radius:99px;overflow:hidden;margin:12px 0}.meter span{display:block;height:100%;width:0;background:linear-gradient(90deg,#ffbf69,#5fd5a1);transition:width .2s}.footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:.9rem}.pill{display:inline-block;border:1px solid #38608d;color:#a9d3ff;padding:4px 9px;border-radius:99px;font-size:.78rem}
+@media(max-width:800px){.hero{grid-template-columns:1fr;padding-top:55px}.shield{min-height:220px}.grid{grid-template-columns:1fr 1fr}.links{gap:10px;font-size:.82rem}}
+@media(max-width:560px){nav{align-items:flex-start;padding:14px 0;flex-direction:column}.links{gap:12px}.grid,.steps{grid-template-columns:1fr}.hero h1{letter-spacing:-1px}.section{padding:42px 0}.toolrow{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><nav>
+<a class="brand" href="#home"><span class="logo">C</span> CyberSafe</a>
+<div class="links"><a href="#threats">Угрозы</a><a href="#scams">Мошенничество</a><a href="#protect">Защита</a><a href="#quiz">Тест</a></div>
+</nav></div></header>
+<main>
+<section class="wrap hero" id="home">
+<div><div class="eyebrow">Цифровая грамотность • безопасность онлайн</div>
+<h1>Твоя безопасность <span class="gradient">в интернете</span></h1>
+<p class="lead">Узнай, как распознавать онлайн-угрозы, защищать личные данные и не попадаться на уловки мошенников. Несколько простых привычек могут сделать интернет безопаснее.</p>
+<div class="actions"><a class="btn" href="#protect">Узнать правила</a><a class="btn secondary" href="#quiz">Проверить себя</a></div>
+</div>
+<div class="shield"><span class="floating f1">🔐 Защита данных</span><div class="shield-icon">🛡️</div><span class="floating f2">● Ты контролируешь безопасность</span></div>
+</section>
+<section class="section"><div class="wrap">
+<div class="section-head"><span class="pill">Почему это важно?</span><h2>Интернет открывает возможности — и требует осторожности</h2><p class="muted">Мы общаемся, учимся, играем и покупаем онлайн. Поэтому важно понимать, какие данные мы публикуем и кому доверяем.</p></div>
+<div class="grid">
+<article class="card"><div class="ico">🎣</div><h3>Фишинг</h3><p>Поддельные письма и сайты пытаются заставить человека раскрыть пароль или другие данные.</p></article>
+<article class="card"><div class="ico">🪪</div><h3>Кража данных</h3><p>Личная информация может попасть к посторонним, если делиться ею без осторожности.</p></article>
+<article class="card"><div class="ico">🎭</div><h3>Мошенничество</h3><p>Злоумышленники могут притворяться знакомыми, службами поддержки или магазинами.</p></article>
+</div></div></section>
+<section class="section" id="threats"><div class="wrap">
+<div class="section-head"><span class="pill">Раздел 01</span><h2>Какие угрозы встречаются онлайн?</h2><p class="muted">Важно не паниковать, а замечать подозрительные признаки и проверять информацию.</p></div>
+<div class="grid">
+<article class="card"><div class="ico">📩</div><h3>Подозрительные сообщения</h3><p>Неожиданные просьбы срочно перейти по ссылке, сообщить код или оплатить что-либо.</p></article>
+<article class="card"><div class="ico">🦠</div><h3>Вредоносные программы</h3><p>Незнакомые файлы и приложения могут повредить устройство или получить доступ к информации.</p></article>
+<article class="card"><div class="ico">🔓</div><h3>Слабая защита аккаунта</h3><p>Один и тот же простой пароль на разных сайтах повышает риск потери доступа к аккаунтам.</p></article>
+</div></div></section>
+<section class="section" id="protect"><div class="wrap">
+<div class="section-head"><span class="pill">Раздел 02</span><h2>Пять правил цифровой безопасности</h2><p class="muted">Сохрани эти привычки и используй их каждый день.</p></div>
+<div class="steps">
+<div class="step"><span class="num">1</span><div><b>Создавай уникальные пароли</b><div class="muted">Используй длинные пароли или парольные фразы. Не повторяй один пароль на разных сервисах.</div></div></div>
+<div class="step"><span class="num">2</span><div><b>Включай двухфакторную защиту</b><div class="muted">Дополнительное подтверждение входа помогает защитить аккаунт, даже если пароль стал известен кому-то ещё.</div></div></div>
+<div class="step"><span class="num">3</span><div><b>Проверяй ссылки и отправителя</b><div class="muted">Не открывай неожиданные ссылки. Проверяй адрес сайта самостоятельно через официальное приложение или сайт.</div></div></div>
+<div class="step"><span class="num">4</span><div><b>Не сообщай коды подтверждения</b><div class="muted">Никому не отправляй одноразовые коды, пароли и данные банковской карты.</div></div></div>
+<div class="step"><span class="num">5</span><div><b>Обновляй устройства и приложения</b><div class="muted">Обновления часто закрывают обнаруженные уязвимости и улучшают защиту.</div></div></div>
+<div class="step"><span class="num">✓</span><div><b>Думай перед публикацией</b><div class="muted">Не выкладывай адрес, документы, геолокацию и другие личные сведения в открытый доступ.</div></div></div>
+</div></div></section>
+
+<section class="section" id="scams"><div class="wrap">
+<div class="section-head"><span class="pill">Раздел 02 • Учимся распознавать обман</span><h2>Популярные схемы мошенничества</h2><p class="muted">Мошенники часто давят на эмоции: пугают, торопят или обещают лёгкую выгоду. Сделай паузу и проверь информацию.</p></div>
+<div class="grid">
+<article class="card"><div class="ico">📦</div><h3>«Проблема с доставкой»</h3><p>Приходит сообщение о посылке и просьба оплатить небольшую сумму по ссылке. Не вводи данные карты на неизвестных страницах. Проверь заказ в официальном приложении доставки.</p></article>
+<article class="card"><div class="ico">💳</div><h3>«Вы выиграли приз»</h3><p>Сообщают о неожиданном выигрыше, но просят оплатить комиссию или сообщить банковские данные. Настоящий приз не должен требовать от тебя пароль или SMS-код.</p></article>
+<article class="card"><div class="ico">👥</div><h3>«Это твой знакомый»</h3><p>Взломанный аккаунт друга может просить деньги или код. Свяжись с человеком другим способом и уточни, действительно ли он отправлял сообщение.</p></article>
+<article class="card"><div class="ico">🏦</div><h3>«Звонок из банка»</h3><p>Звонящий может представиться сотрудником банка и пугать подозрительной операцией. Заверши разговор и сам позвони по номеру с официального сайта или карты.</p></article>
+<article class="card"><div class="ico">🧑‍💻</div><h3>«Техническая поддержка»</h3><p>Незнакомец предлагает установить программу или показать экран, чтобы «починить» устройство. Не предоставляй удалённый доступ неизвестным людям.</p></article>
+<article class="card"><div class="ico">🛍️</div><h3>Поддельный интернет-магазин</h3><p>Слишком низкая цена, отсутствие контактов и только предоплата могут быть тревожными признаками. Проверь отзывы и продавца на независимых площадках.</p></article>
+</div></div></section>
+<section class="section"><div class="wrap">
+<div class="section-head"><span class="pill">Памятка</span><h2>Что делать, если тебе написали мошенники?</h2><p class="muted">Простой порядок действий поможет не принимать поспешных решений.</p></div>
+<div class="steps">
+<div class="step"><span class="num">1</span><div><b>Остановись</b><div class="muted">Не торопись отвечать, переводить деньги или нажимать на ссылку, даже если сообщение выглядит срочным.</div></div></div>
+<div class="step"><span class="num">2</span><div><b>Проверь отправителя</b><div class="muted">Свяжись с человеком или организацией через известный тебе официальный канал.</div></div></div>
+<div class="step"><span class="num">3</span><div><b>Не делись секретными данными</b><div class="muted">Не сообщай пароли, коды подтверждения, PIN-код и полные данные карты.</div></div></div>
+<div class="step"><span class="num">4</span><div><b>Попроси помощи</b><div class="muted">Если ты уже перешёл по подозрительной ссылке или отправил данные, сразу обратись к взрослому, которому доверяешь, и в официальный сервис или банк.</div></div></div>
+</div></div></section>
+<section class="section"><div class="wrap">
+<div class="section-head"><span class="pill">Полезные привычки</span><h2>Защити свои аккаунты</h2></div>
+<div class="grid">
+<article class="card"><div class="ico">🔑</div><h3>Менеджер паролей</h3><p>Специальное приложение помогает создавать и хранить уникальные пароли. Защищай его надёжной главной парольной фразой.</p></article>
+<article class="card"><div class="ico">📲</div><h3>Проверка входов</h3><p>Периодически просматривай активные сеансы и устройства в настройках аккаунта. Завершай незнакомые сеансы.</p></article>
+<article class="card"><div class="ico">☁️</div><h3>Резервные копии</h3><p>Сохраняй важные файлы в резервной копии, чтобы не потерять их при поломке или потере устройства.</p></article>
+<article class="card"><div class="ico">🛡️</div><h3>Настройки приватности</h3><p>Ограничивай круг людей, которые видят публикации, геолокацию и личные сведения в социальных сетях.</p></article>
+<article class="card"><div class="ico">⬆️</div><h3>Обновления</h3><p>Устанавливай обновления операционной системы и приложений из официальных источников.</p></article>
+<article class="card"><div class="ico">🧠</div><h3>Проверяй факты</h3><p>Не доверяй одному сообщению или скриншоту. Ищи подтверждение в официальных источниках.</p></article>
+</div></div></section>
+
+<section class="section" id="practice"><div class="wrap">
+<div class="section-head"><span class="pill">Раздел 03</span><h2>Пример: распознай фишинг</h2><p class="muted">Посмотри на учебный пример. Это вымышленное сообщение — не переходи по ссылкам из незнакомых сообщений.</p></div>
+<div class="demo"><span class="pill">Учебный пример сообщения</span><div class="message"><small>Отправитель: «Служба поддержки» (неизвестный адрес)</small><b>«Ваш аккаунт будет заблокирован через 10 минут! Срочно подтвердите пароль и код входа по ссылке»</b><p class="redflag">Подозрительные признаки: срочность, просьба сообщить пароль и код, неизвестный отправитель.</p></div>
+<p><b>Что делать?</b> Не отвечать и не открывать ссылку. Зайти в сервис самостоятельно через официальное приложение или известный адрес сайта. При необходимости сообщить о сообщении через официальные каналы поддержки.</p></div>
+</div></section>
+<section class="section"><div class="wrap">
+<div class="section-head"><span class="pill">Информатика в действии</span><h2>Как технологии помогают защищать нас?</h2></div>
+<div class="grid">
+<article class="card"><div class="ico">🤖</div><h3>Искусственный интеллект</h3><p>Может анализировать большое количество событий и помогать находить необычную активность или подозрительные сообщения.</p></article>
+<article class="card"><div class="ico">🔐</div><h3>Шифрование</h3><p>Преобразует информацию так, чтобы прочитать её могли только те, у кого есть нужный ключ.</p></article>
+<article class="card"><div class="ico">🧱</div><h3>Защитные системы</h3><p>Антивирусы, фильтры и системы обнаружения угроз помогают выявлять опасные файлы и действия.</p></article>
+</div></div></section>
+<section class="section" id="quiz"><div class="wrap">
+<div class="section-head"><span class="pill">Раздел 04 • Интерактив</span><h2>Проверь свои знания</h2><p class="muted">Ответь на 15 вопросов и проверь, насколько хорошо ты умеешь распознавать онлайн-угрозы.</p></div>
+<div class="quizbox"><div class="muted" id="progress">Вопрос 1 из 15</div><div class="meter"><span id="bar"></span></div><p class="question" id="question"></p><div class="answers" id="answers"></div><div class="feedback" id="feedback" aria-live="polite"></div><div class="quiz-controls"><span class="muted" id="score"></span><button class="btn" id="next" disabled>Следующий вопрос →</button></div></div>
+</div></section>
+<section class="section"><div class="wrap">
+<div class="section-head"><span class="pill">Итог проекта</span><h2>Безопасность начинается с привычек</h2><p class="muted">Информатика помогает создавать инструменты защиты, но внимательность пользователя тоже очень важна. Проверяй источники, береги личные данные и делись знаниями с другими.</p></div>
+</div></section>
+</main>
+<footer class="footer"><div class="wrap">© 2026 CyberSafe • Учебный проект по информатике<br><span>Материал носит образовательный характер. Не вводи настоящие пароли и личные данные в демонстрационные формы.</span></div></footer>
+<script>
+const questions=[
+{q:"Тебе пришло сообщение: «Срочно отправь код из SMS, иначе аккаунт заблокируют». Что делать?",a:["Отправить код","Не сообщать код и проверить уведомление через официальный сервис","Переслать сообщение друзьям"],c:1,e:"Одноразовые коды нельзя сообщать другим людям. Проверяй уведомления только через официальный сервис."},
+{q:"Какой пароль безопаснее?",a:["12345678","qwerty2026","Длинная уникальная парольная фраза"],c:2,e:"Длинный уникальный пароль сложнее угадать. Не используй один пароль везде."},
+{q:"Что такое фишинг?",a:["Попытка обманом получить личные данные","Способ ускорить интернет","Резервное копирование файлов"],c:0,e:"Фишинг — обман с помощью поддельных сообщений, сайтов или страниц входа."},
+{q:"Что лучше сделать с неожиданной ссылкой от неизвестного отправителя?",a:["Открыть, чтобы посмотреть","Не переходить и проверить отправителя другим способом","Ввести на открывшемся сайте пароль"],c:1,e:"Не открывай подозрительные ссылки. Самостоятельно перейди на официальный сайт."},
+{q:"Зачем нужна двухфакторная аутентификация?",a:["Чтобы добавить второй способ подтверждения входа","Чтобы сделать пароль короче","Чтобы отключить обновления"],c:0,e:"Второй этап подтверждения затрудняет доступ к аккаунту посторонним."},
+{q:"Незнакомец звонит и представляется сотрудником банка. Он просит назвать код из SMS. Что делать?",a:["Назвать код, если он знает твоё имя","Сразу завершить разговор и связаться с банком по официальному номеру","Продолжить разговор и сообщить данные карты"],c:1,e:"Не сообщай коды и данные карты по телефону. Самостоятельно свяжись с банком через официальный канал."},
+{q:"Друг прислал необычную просьбу срочно перевести деньги в мессенджере. Как поступить?",a:["Сразу перевести","Попросить его прислать ещё один код","Позвонить другу или проверить просьбу другим способом"],c:2,e:"Аккаунт друга могли взломать. Уточни просьбу по другому каналу связи."},
+{q:"На сайте магазина цена намного ниже обычной, а оплатить можно только переводом на личную карту. Это…",a:["Повод проверить магазин и не торопиться с оплатой","Гарантия выгодной покупки","Обычное требование всех магазинов"],c:0,e:"Слишком низкая цена и перевод на личную карту могут быть признаками мошенничества. Проверь продавца."},
+{q:"Что следует делать с приложениями на телефоне?",a:["Скачивать их из случайных ссылок","Устанавливать из официальных магазинов и проверять разработчика","Устанавливать всё, что прислали в чате"],c:1,e:"Официальные магазины и проверка разработчика снижают риск установки вредоносного приложения."},
+{q:"Как безопаснее пользоваться общественным Wi-Fi?",a:["Вводить любые пароли на любых сайтах","Отключить блокировку телефона","Избегать важных операций в неизвестной сети и использовать защищённые сайты и приложения"],c:2,e:"Неизвестные сети могут быть небезопасны. Для важных операций лучше использовать доверенную сеть и официальные приложения."},
+{q:"Что такое персональные данные?",a:["Информация, которая относится к конкретному человеку","Только погода","Только название любимой игры"],c:0,e:"К персональным данным могут относиться имя, адрес, номер телефона, фото, документы и другие сведения."},
+{q:"Что делать, если ты случайно сообщил пароль на подозрительном сайте?",a:["Ничего не делать","Сразу сменить пароль через официальный сайт, завершить неизвестные сеансы и включить 2FA","Отправить новый пароль тому же отправителю"],c:1,e:"Смени пароль на официальном сайте, особенно если он повторялся на других сервисах. Проверь активные сеансы и включи дополнительную защиту."},
+{q:"Зачем устанавливать обновления системы?",a:["Они только меняют обои","Они нужны только для новых игр","Они могут исправлять ошибки и закрывать уязвимости безопасности"],c:2,e:"Обновления часто содержат исправления безопасности. Устанавливай их из официальных источников."},
+{q:"Тебе предлагают установить программу для удалённого управления устройством, чтобы «помочь с аккаунтом». Что делать?",a:["Не давать доступ незнакомому человеку и обратиться в официальную поддержку","Установить и передать управление","Отключить пароль"],c:0,e:"Не предоставляй удалённый доступ неизвестным людям. Обращайся в официальную поддержку самостоятельно."},
+{q:"Какой признак может указывать на мошенническое сообщение?",a:["Сообщение от знакомого, которого ты проверил","Срочность, угрозы и просьба раскрыть секретные коды","Обычное уведомление внутри официального приложения"],c:1,e:"Мошенники часто создают давление и торопят. Сделай паузу и проверь информацию независимо."}
+];
+let index=0,correct=0,chosen=false;
+const q=document.getElementById('question'),answers=document.getElementById('answers'),feedback=document.getElementById('feedback'),next=document.getElementById('next');
+function render(){
+ const item=questions[index];chosen=false;
+ document.getElementById('progress').textContent=`Вопрос ${index+1} из ${questions.length}`;
+ document.getElementById('bar').style.width=`${index/questions.length*100}%`;
+ q.textContent=item.q;answers.innerHTML='';feedback.textContent='';next.disabled=true;next.textContent=index===questions.length-1?'Показать результат':'Следующий вопрос →';
+ item.a.forEach((answer,i)=>{const b=document.createElement('button');b.className='answer';b.textContent=answer;b.onclick=()=>select(i);answers.appendChild(b)});
+ document.getElementById('score').textContent=`Правильных ответов: ${correct}`;
+}
+function select(i){
+ if(chosen)return;chosen=true;const item=questions[index];const buttons=[...answers.children];
+ buttons.forEach((b,j)=>{b.disabled=true;if(j===item.c)b.style.borderColor='#65d6a2';if(j===i&&i!==item.c)b.style.borderColor='#ff9b9b'});
+ if(i===item.c){correct++;feedback.textContent=item.e}else{feedback.textContent='Не совсем. '+item.e}
+ document.getElementById('score').textContent=`Правильных ответов: ${correct}`;document.getElementById('bar').style.width=`${(index+1)/questions.length*100}%`;next.disabled=false;
+}
+next.onclick=()=>{if(!chosen)return;if(index<questions.length-1){index++;render()}else{q.textContent=`Твой результат: ${correct} из ${questions.length}`;answers.innerHTML='';feedback.textContent=correct===5?'Отлично! Ты хорошо знаешь основы цифровой безопасности.':correct>=3?'Хороший результат! Повтори правила, в которых ошибся.':'Повтори советы выше и попробуй ещё раз.';next.textContent='Пройти ещё раз';next.disabled=false;next.onclick=()=>{index=0;correct=0;next.onclick=advance;render()}}};
+function advance(){if(!chosen)return;if(index<questions.length-1){index++;render()}}
+render();
+</script>
+</body>
+</html>
